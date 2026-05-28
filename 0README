@@ -1,0 +1,22 @@
+NOTE: I created a conda environment called "arduinoEnv". Activate this for some aspects of visualizing camera images via python
+
+Alright so this is my directory for my Arduino project
+
+As of right now I have a working wiring for the screen [TFT LCD] but I haven't bene able to read/write to the SD card yet. I have not had any success interfacing with the camera. Will see if I can do all of the above.
+
+Code List:
+my_graphics was a test for Furman L. Templeton career day. Easy code to send a message and have it flash across the screen.
+
+sdinfo_edit and readCard_dispImg both dont do anything at all at this moment. Theoretically readCard_dispImg was my effort to read AND send image to the screen.
+
+graphicstest is the standard test of the card from adafruit. This is what I edited to get the "my_graphics" code to work. Archive in OLDcode
+
+Parts list:
+
+Adafruit 1.44" Color TFT LCD Display with MicroSD Card Breakout
+	 [Part No. 2088 SID 8.6.3] ST7735R
+Adafruit Trinket M0 [Part No. 3500 SID 4.3.4]
+Adafruit Lilon/LiPoly Bakpack Add-On fro ProTrinket [Part No. 2124 SID 2.2.3]
+Lithium Ion Polymer Battery - 3.7V 1200mAh [Part No. 258 SID 4.3.3]
+Standard BreadBoard
+Arduino ELEGOO UNO R3

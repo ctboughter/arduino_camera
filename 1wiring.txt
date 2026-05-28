@@ -1,0 +1,19 @@
+Alright so again take with a grain of salt, this is all coming from chatGPT, so it could be some nonesense
+
+This has been consistent: you can share the SPI wiring for the two components
+
+MOSI and SI on 11
+MISO and SO on 12
+SCK and SCK on 13
+Camera CS on 10
+TFT CS on 9 - I think this is "TCS" on board
+SD CS on 6 - I think this is "CCS" on board
+D/C on board to 8
+RST on board to 7
+
+As a note on the board, Vin and 3.3V are both for voltage input.
+Use Vin, because it allows for slightly higher voltage
+
+For reference, as of 02/21/26 I have the blue cable starting at ground and then everything follows consequetively from there (Can be hard to match up)
+
+Wiring maybe ok, now dealing with board

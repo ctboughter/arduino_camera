@@ -1,0 +1,37 @@
+NEW NOTES, 02/27/26: Most of the things are working now! Just onto the camera.
+
+Before we get into details, things are working so save gpt_camCode_v1 as of this date. Make changes from here to get the camera working.
+
+As a note, we followed the stuff below the "#" line. Seems like we ARE doing better
+
+All of the code can compile with all of the packages, we have the ESP32 board
+
+With this, we have the TFT screen and the SD card functioning (finally). It turns out we needed to carefully define all of the pins we are using to get the screen SD card reader to work (we also needed it properly formatted BEFORE interfacing through this screen)
+
+ALSO ALSO, the wiring really matters a lot. We had faulty wiring early on, so communication with the board was unreliable. Appears now that I fixed the wiring, we can get consistent detection of the SD card
+
+So, now, we just need a way of checking the Camera!!! WOOO
+
+#############################################################################
+
+AS A NOTE, ON 02/21/26 we actually have uploadable code! (Which still does not work). Basically, was able to isolate the issue to "JPEGdecoder". Everything else appears to be working more or less fine, at least for code.
+
+So, need to find a new module for taking in the ARDUCAM data and writing it out to the TFT
+
+Lets call this gpt_camCode_v0, and now do iterations on this
+
+Alright so uploading my materials up to ChatGPT actually helped quite a bit. The stupid machine basically is suggesting that I can't run all of this on an arduino uno. Bummer...
+
+Basically the Uno only has 2KB RAM. So, it can't process all of this stuff.
+
+The OV5642 only outputs data in JPEG or RAW format
+
+The TFT Display does not have a built-in JPEG decoding...
+
+So, I can NEVER go straight from the camera to the view-finder. Would need a decoder
+
+ChatGPT suggests switching from UNO to ESP32. Has 520KB RAM, Fast SPI+DMA AND JPEG decoding.
+
+Even better. Probably a raspberry pi. Raspberry Pi 4, apparently
+
+Nope, it lost the thread! Pi is NOT GOOD for my current camera setup
